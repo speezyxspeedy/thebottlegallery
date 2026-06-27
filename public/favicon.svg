@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="32" fill="#0f0c0a"/>
+  <circle cx="42" cy="18" r="12" fill="#74639a" opacity=".72"/>
+  <path d="M27 12h10v13c7 3 12 10 12 19 0 11-8 20-20 20S9 55 9 44c0-9 5-16 12-19V12h6Z" fill="#67b9b5"/>
+  <path d="M18 43c7-13 14-18 24-23-4 11-10 19-24 23Z" fill="#d5b56f"/>
+  <text x="32" y="54" text-anchor="middle" font-family="Georgia, serif" font-size="13" font-weight="700" fill="#fbf5ea">TBG</text>
+</svg>

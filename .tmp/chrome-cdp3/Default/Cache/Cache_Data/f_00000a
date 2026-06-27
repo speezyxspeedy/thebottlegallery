@@ -1,0 +1,258 @@
+import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/components/sections/Header.jsx");import __vite__cjsImport0_react_jsxDevRuntime from "/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=2872d81b"; const jsxDEV = __vite__cjsImport0_react_jsxDevRuntime["jsxDEV"];
+import * as RefreshRuntime from "/@react-refresh";
+const inWebWorker = typeof WorkerGlobalScope !== "undefined" && self instanceof WorkerGlobalScope;
+let prevRefreshReg;
+let prevRefreshSig;
+if (import.meta.hot && !inWebWorker) {
+  if (!window.$RefreshReg$) {
+    throw new Error(
+      "@vitejs/plugin-react can't detect preamble. Something is wrong."
+    );
+  }
+  prevRefreshReg = window.$RefreshReg$;
+  prevRefreshSig = window.$RefreshSig$;
+  window.$RefreshReg$ = RefreshRuntime.getRefreshReg("C:/Users/speedy/Desktop/thebottlegallery/src/components/sections/Header.jsx");
+  window.$RefreshSig$ = RefreshRuntime.createSignatureFunctionForTransform;
+}
+var _s = $RefreshSig$();
+import { LockKeyhole, Menu, Store, X } from "/node_modules/.vite/deps/lucide-react.js?v=6df40a36";
+import __vite__cjsImport4_react from "/node_modules/.vite/deps/react.js?v=2872d81b"; const useState = __vite__cjsImport4_react["useState"];
+const navItems = [
+  ["Featured", "featured"],
+  ["Catalog", "catalog"],
+  ["Festival", "festival"],
+  ["Lookbook", "lookbook"],
+  ["Contact", "contact"]
+];
+export default function Header({ mode, onModeChange, isAdmin }) {
+  _s();
+  const [open, setOpen] = useState(false);
+  function goTo(id) {
+    setOpen(false);
+    onModeChange("site");
+    requestAnimationFrame(() => document.getElementById(id)?.scrollIntoView());
+  }
+  return /* @__PURE__ */ jsxDEV("header", { className: "fixed inset-x-0 top-0 z-40 border-b border-white/25 bg-porcelain/82 backdrop-blur-xl", children: [
+    /* @__PURE__ */ jsxDEV("div", { className: "mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8", children: [
+      /* @__PURE__ */ jsxDEV(
+        "button",
+        {
+          type: "button",
+          onClick: () => onModeChange("site"),
+          className: "flex items-center gap-3 text-left",
+          children: [
+            /* @__PURE__ */ jsxDEV("span", { className: "grid h-10 w-10 place-items-center rounded-full bg-ink font-display text-lg text-champagne shadow-glow", children: "TBG" }, void 0, false, {
+              fileName: "C:/Users/speedy/Desktop/thebottlegallery/src/components/sections/Header.jsx",
+              lineNumber: 48,
+              columnNumber: 11
+            }, this),
+            /* @__PURE__ */ jsxDEV("span", { children: [
+              /* @__PURE__ */ jsxDEV("span", { className: "block font-display text-xl leading-none text-ink", children: "The Bottle Gallery" }, void 0, false, {
+                fileName: "C:/Users/speedy/Desktop/thebottlegallery/src/components/sections/Header.jsx",
+                lineNumber: 52,
+                columnNumber: 13
+              }, this),
+              /* @__PURE__ */ jsxDEV("span", { className: "block text-[10px] font-bold uppercase tracking-[0.25em] text-bronze", children: "Handmade Decor" }, void 0, false, {
+                fileName: "C:/Users/speedy/Desktop/thebottlegallery/src/components/sections/Header.jsx",
+                lineNumber: 55,
+                columnNumber: 13
+              }, this)
+            ] }, void 0, true, {
+              fileName: "C:/Users/speedy/Desktop/thebottlegallery/src/components/sections/Header.jsx",
+              lineNumber: 51,
+              columnNumber: 11
+            }, this)
+          ]
+        },
+        void 0,
+        true,
+        {
+          fileName: "C:/Users/speedy/Desktop/thebottlegallery/src/components/sections/Header.jsx",
+          lineNumber: 43,
+          columnNumber: 9
+        },
+        this
+      ),
+      /* @__PURE__ */ jsxDEV("nav", { className: "hidden items-center gap-7 lg:flex", children: navItems.map(
+        ([label, id]) => /* @__PURE__ */ jsxDEV(
+          "button",
+          {
+            type: "button",
+            onClick: () => goTo(id),
+            className: "text-sm font-semibold text-espresso/72 transition hover:text-ink",
+            children: label
+          },
+          id,
+          false,
+          {
+            fileName: "C:/Users/speedy/Desktop/thebottlegallery/src/components/sections/Header.jsx",
+            lineNumber: 63,
+            columnNumber: 11
+          },
+          this
+        )
+      ) }, void 0, false, {
+        fileName: "C:/Users/speedy/Desktop/thebottlegallery/src/components/sections/Header.jsx",
+        lineNumber: 61,
+        columnNumber: 9
+      }, this),
+      /* @__PURE__ */ jsxDEV("div", { className: "hidden items-center gap-2 lg:flex", children: [
+        /* @__PURE__ */ jsxDEV(
+          "button",
+          {
+            type: "button",
+            onClick: () => onModeChange("admin"),
+            className: "inline-flex min-h-10 items-center gap-2 rounded-[8px] border border-espresso/10 bg-white/60 px-4 text-sm font-semibold text-espresso transition hover:bg-ink hover:text-porcelain",
+            children: [
+              /* @__PURE__ */ jsxDEV(LockKeyhole, { className: "h-4 w-4" }, void 0, false, {
+                fileName: "C:/Users/speedy/Desktop/thebottlegallery/src/components/sections/Header.jsx",
+                lineNumber: 80,
+                columnNumber: 13
+              }, this),
+              isAdmin ? "Dashboard" : "Admin"
+            ]
+          },
+          void 0,
+          true,
+          {
+            fileName: "C:/Users/speedy/Desktop/thebottlegallery/src/components/sections/Header.jsx",
+            lineNumber: 75,
+            columnNumber: 11
+          },
+          this
+        ),
+        mode === "admin" && /* @__PURE__ */ jsxDEV(
+          "button",
+          {
+            type: "button",
+            onClick: () => onModeChange("site"),
+            className: "inline-flex min-h-10 items-center gap-2 rounded-[8px] bg-ink px-4 text-sm font-semibold text-porcelain transition hover:bg-bronze",
+            children: [
+              /* @__PURE__ */ jsxDEV(Store, { className: "h-4 w-4" }, void 0, false, {
+                fileName: "C:/Users/speedy/Desktop/thebottlegallery/src/components/sections/Header.jsx",
+                lineNumber: 89,
+                columnNumber: 15
+              }, this),
+              "Storefront"
+            ]
+          },
+          void 0,
+          true,
+          {
+            fileName: "C:/Users/speedy/Desktop/thebottlegallery/src/components/sections/Header.jsx",
+            lineNumber: 84,
+            columnNumber: 11
+          },
+          this
+        )
+      ] }, void 0, true, {
+        fileName: "C:/Users/speedy/Desktop/thebottlegallery/src/components/sections/Header.jsx",
+        lineNumber: 74,
+        columnNumber: 9
+      }, this),
+      /* @__PURE__ */ jsxDEV(
+        "button",
+        {
+          type: "button",
+          onClick: () => setOpen((value) => !value),
+          className: "inline-flex h-11 w-11 items-center justify-center rounded-[8px] border border-espresso/10 bg-white/65 lg:hidden",
+          "aria-label": "Open menu",
+          children: open ? /* @__PURE__ */ jsxDEV(X, { className: "h-5 w-5" }, void 0, false, {
+            fileName: "C:/Users/speedy/Desktop/thebottlegallery/src/components/sections/Header.jsx",
+            lineNumber: 101,
+            columnNumber: 19
+          }, this) : /* @__PURE__ */ jsxDEV(Menu, { className: "h-5 w-5" }, void 0, false, {
+            fileName: "C:/Users/speedy/Desktop/thebottlegallery/src/components/sections/Header.jsx",
+            lineNumber: 101,
+            columnNumber: 47
+          }, this)
+        },
+        void 0,
+        false,
+        {
+          fileName: "C:/Users/speedy/Desktop/thebottlegallery/src/components/sections/Header.jsx",
+          lineNumber: 95,
+          columnNumber: 9
+        },
+        this
+      )
+    ] }, void 0, true, {
+      fileName: "C:/Users/speedy/Desktop/thebottlegallery/src/components/sections/Header.jsx",
+      lineNumber: 42,
+      columnNumber: 7
+    }, this),
+    open && /* @__PURE__ */ jsxDEV("div", { className: "border-t border-white/50 bg-porcelain px-4 pb-4 lg:hidden", children: /* @__PURE__ */ jsxDEV("div", { className: "grid gap-2 pt-3", children: [
+      navItems.map(
+        ([label, id]) => /* @__PURE__ */ jsxDEV(
+          "button",
+          {
+            type: "button",
+            onClick: () => goTo(id),
+            className: "rounded-[8px] px-3 py-3 text-left text-sm font-semibold text-espresso hover:bg-white",
+            children: label
+          },
+          id,
+          false,
+          {
+            fileName: "C:/Users/speedy/Desktop/thebottlegallery/src/components/sections/Header.jsx",
+            lineNumber: 109,
+            columnNumber: 11
+          },
+          this
+        )
+      ),
+      /* @__PURE__ */ jsxDEV(
+        "button",
+        {
+          type: "button",
+          onClick: () => {
+            setOpen(false);
+            onModeChange("admin");
+          },
+          className: "rounded-[8px] bg-ink px-3 py-3 text-left text-sm font-semibold text-porcelain",
+          children: "Admin Dashboard"
+        },
+        void 0,
+        false,
+        {
+          fileName: "C:/Users/speedy/Desktop/thebottlegallery/src/components/sections/Header.jsx",
+          lineNumber: 118,
+          columnNumber: 13
+        },
+        this
+      )
+    ] }, void 0, true, {
+      fileName: "C:/Users/speedy/Desktop/thebottlegallery/src/components/sections/Header.jsx",
+      lineNumber: 107,
+      columnNumber: 11
+    }, this) }, void 0, false, {
+      fileName: "C:/Users/speedy/Desktop/thebottlegallery/src/components/sections/Header.jsx",
+      lineNumber: 106,
+      columnNumber: 7
+    }, this)
+  ] }, void 0, true, {
+    fileName: "C:/Users/speedy/Desktop/thebottlegallery/src/components/sections/Header.jsx",
+    lineNumber: 41,
+    columnNumber: 5
+  }, this);
+}
+_s(Header, "xG1TONbKtDWtdOTrXaTAsNhPg/Q=");
+_c = Header;
+var _c;
+$RefreshReg$(_c, "Header");
+if (import.meta.hot && !inWebWorker) {
+  window.$RefreshReg$ = prevRefreshReg;
+  window.$RefreshSig$ = prevRefreshSig;
+}
+if (import.meta.hot && !inWebWorker) {
+  RefreshRuntime.__hmr_import(import.meta.url).then((currentExports) => {
+    RefreshRuntime.registerExportsForReactRefresh("C:/Users/speedy/Desktop/thebottlegallery/src/components/sections/Header.jsx", currentExports);
+    import.meta.hot.accept((nextExports) => {
+      if (!nextExports) return;
+      const invalidateMessage = RefreshRuntime.validateRefreshBoundaryAndEnqueueUpdate("C:/Users/speedy/Desktop/thebottlegallery/src/components/sections/Header.jsx", currentExports, nextExports);
+      if (invalidateMessage) import.meta.hot.invalidate(invalidateMessage);
+    });
+  });
+}
+
+//# sourceMappingURL=data:application/json;base64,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O0FBQU0sSUFBQWdCO0FBQUEsYUFBQUEsSUFBQSIsIm5hbWVzIjpbIkxvY2tLZXlob2xlIiwiTWVudSIsIlN0b3JlIiwiWCIsInVzZVN0YXRlIiwibmF2SXRlbXMiLCJIZWFkZXIiLCJtb2RlIiwib25Nb2RlQ2hhbmdlIiwiaXNBZG1pbiIsIl9zIiwib3BlbiIsInNldE9wZW4iLCJnb1RvIiwiaWQiLCJyZXF1ZXN0QW5pbWF0aW9uRnJhbWUiLCJkb2N1bWVudCIsImdldEVsZW1lbnRCeUlkIiwic2Nyb2xsSW50b1ZpZXciLCJtYXAiLCJsYWJlbCIsInZhbHVlIiwiX2MiXSwiaWdub3JlTGlzdCI6W10sInNvdXJjZXMiOlsiSGVhZGVyLmpzeCJdLCJzb3VyY2VzQ29udGVudCI6WyJpbXBvcnQgeyBMb2NrS2V5aG9sZSwgTWVudSwgU3RvcmUsIFggfSBmcm9tIFwibHVjaWRlLXJlYWN0XCI7XG5pbXBvcnQgeyB1c2VTdGF0ZSB9IGZyb20gXCJyZWFjdFwiO1xuXG5jb25zdCBuYXZJdGVtcyA9IFtcbiAgW1wiRmVhdHVyZWRcIiwgXCJmZWF0dXJlZFwiXSxcbiAgW1wiQ2F0YWxvZ1wiLCBcImNhdGFsb2dcIl0sXG4gIFtcIkZlc3RpdmFsXCIsIFwiZmVzdGl2YWxcIl0sXG4gIFtcIkxvb2tib29rXCIsIFwibG9va2Jvb2tcIl0sXG4gIFtcIkNvbnRhY3RcIiwgXCJjb250YWN0XCJdLFxuXTtcblxuZXhwb3J0IGRlZmF1bHQgZnVuY3Rpb24gSGVhZGVyKHsgbW9kZSwgb25Nb2RlQ2hhbmdlLCBpc0FkbWluIH0pIHtcbiAgY29uc3QgW29wZW4sIHNldE9wZW5dID0gdXNlU3RhdGUoZmFsc2UpO1xuXG4gIGZ1bmN0aW9uIGdvVG8oaWQpIHtcbiAgICBzZXRPcGVuKGZhbHNlKTtcbiAgICBvbk1vZGVDaGFuZ2UoXCJzaXRlXCIpO1xuICAgIHJlcXVlc3RBbmltYXRpb25GcmFtZSgoKSA9PiBkb2N1bWVudC5nZXRFbGVtZW50QnlJZChpZCk/LnNjcm9sbEludG9WaWV3KCkpO1xuICB9XG5cbiAgcmV0dXJuIChcbiAgICA8aGVhZGVyIGNsYXNzTmFtZT1cImZpeGVkIGluc2V0LXgtMCB0b3AtMCB6LTQwIGJvcmRlci1iIGJvcmRlci13aGl0ZS8yNSBiZy1wb3JjZWxhaW4vODIgYmFja2Ryb3AtYmx1ci14bFwiPlxuICAgICAgPGRpdiBjbGFzc05hbWU9XCJteC1hdXRvIGZsZXggaC0xNiBtYXgtdy03eGwgaXRlbXMtY2VudGVyIGp1c3RpZnktYmV0d2VlbiBweC00IHNtOnB4LTYgbGc6cHgtOFwiPlxuICAgICAgICA8YnV0dG9uXG4gICAgICAgICAgdHlwZT1cImJ1dHRvblwiXG4gICAgICAgICAgb25DbGljaz17KCkgPT4gb25Nb2RlQ2hhbmdlKFwic2l0ZVwiKX1cbiAgICAgICAgICBjbGFzc05hbWU9XCJmbGV4IGl0ZW1zLWNlbnRlciBnYXAtMyB0ZXh0LWxlZnRcIlxuICAgICAgICA+XG4gICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPVwiZ3JpZCBoLTEwIHctMTAgcGxhY2UtaXRlbXMtY2VudGVyIHJvdW5kZWQtZnVsbCBiZy1pbmsgZm9udC1kaXNwbGF5IHRleHQtbGcgdGV4dC1jaGFtcGFnbmUgc2hhZG93LWdsb3dcIj5cbiAgICAgICAgICAgIFRCR1xuICAgICAgICAgIDwvc3Bhbj5cbiAgICAgICAgICA8c3Bhbj5cbiAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT1cImJsb2NrIGZvbnQtZGlzcGxheSB0ZXh0LXhsIGxlYWRpbmctbm9uZSB0ZXh0LWlua1wiPlxuICAgICAgICAgICAgICBUaGUgQm90dGxlIEdhbGxlcnlcbiAgICAgICAgICAgIDwvc3Bhbj5cbiAgICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT1cImJsb2NrIHRleHQtWzEwcHhdIGZvbnQtYm9sZCB1cHBlcmNhc2UgdHJhY2tpbmctWzAuMjVlbV0gdGV4dC1icm9uemVcIj5cbiAgICAgICAgICAgICAgSGFuZG1hZGUgRGVjb3JcbiAgICAgICAgICAgIDwvc3Bhbj5cbiAgICAgICAgICA8L3NwYW4+XG4gICAgICAgIDwvYnV0dG9uPlxuXG4gICAgICAgIDxuYXYgY2xhc3NOYW1lPVwiaGlkZGVuIGl0ZW1zLWNlbnRlciBnYXAtNyBsZzpmbGV4XCI+XG4gICAgICAgICAge25hdkl0ZW1zLm1hcCgoW2xhYmVsLCBpZF0pID0+IChcbiAgICAgICAgICAgIDxidXR0b25cbiAgICAgICAgICAgICAga2V5PXtpZH1cbiAgICAgICAgICAgICAgdHlwZT1cImJ1dHRvblwiXG4gICAgICAgICAgICAgIG9uQ2xpY2s9eygpID0+IGdvVG8oaWQpfVxuICAgICAgICAgICAgICBjbGFzc05hbWU9XCJ0ZXh0LXNtIGZvbnQtc2VtaWJvbGQgdGV4dC1lc3ByZXNzby83MiB0cmFuc2l0aW9uIGhvdmVyOnRleHQtaW5rXCJcbiAgICAgICAgICAgID5cbiAgICAgICAgICAgICAge2xhYmVsfVxuICAgICAgICAgICAgPC9idXR0b24+XG4gICAgICAgICAgKSl9XG4gICAgICAgIDwvbmF2PlxuXG4gICAgICAgIDxkaXYgY2xhc3NOYW1lPVwiaGlkZGVuIGl0ZW1zLWNlbnRlciBnYXAtMiBsZzpmbGV4XCI+XG4gICAgICAgICAgPGJ1dHRvblxuICAgICAgICAgICAgdHlwZT1cImJ1dHRvblwiXG4gICAgICAgICAgICBvbkNsaWNrPXsoKSA9PiBvbk1vZGVDaGFuZ2UoXCJhZG1pblwiKX1cbiAgICAgICAgICAgIGNsYXNzTmFtZT1cImlubGluZS1mbGV4IG1pbi1oLTEwIGl0ZW1zLWNlbnRlciBnYXAtMiByb3VuZGVkLVs4cHhdIGJvcmRlciBib3JkZXItZXNwcmVzc28vMTAgYmctd2hpdGUvNjAgcHgtNCB0ZXh0LXNtIGZvbnQtc2VtaWJvbGQgdGV4dC1lc3ByZXNzbyB0cmFuc2l0aW9uIGhvdmVyOmJnLWluayBob3Zlcjp0ZXh0LXBvcmNlbGFpblwiXG4gICAgICAgICAgPlxuICAgICAgICAgICAgPExvY2tLZXlob2xlIGNsYXNzTmFtZT1cImgtNCB3LTRcIiAvPlxuICAgICAgICAgICAge2lzQWRtaW4gPyBcIkRhc2hib2FyZFwiIDogXCJBZG1pblwifVxuICAgICAgICAgIDwvYnV0dG9uPlxuICAgICAgICAgIHttb2RlID09PSBcImFkbWluXCIgJiYgKFxuICAgICAgICAgICAgPGJ1dHRvblxuICAgICAgICAgICAgICB0eXBlPVwiYnV0dG9uXCJcbiAgICAgICAgICAgICAgb25DbGljaz17KCkgPT4gb25Nb2RlQ2hhbmdlKFwic2l0ZVwiKX1cbiAgICAgICAgICAgICAgY2xhc3NOYW1lPVwiaW5saW5lLWZsZXggbWluLWgtMTAgaXRlbXMtY2VudGVyIGdhcC0yIHJvdW5kZWQtWzhweF0gYmctaW5rIHB4LTQgdGV4dC1zbSBmb250LXNlbWlib2xkIHRleHQtcG9yY2VsYWluIHRyYW5zaXRpb24gaG92ZXI6YmctYnJvbnplXCJcbiAgICAgICAgICAgID5cbiAgICAgICAgICAgICAgPFN0b3JlIGNsYXNzTmFtZT1cImgtNCB3LTRcIiAvPlxuICAgICAgICAgICAgICBTdG9yZWZyb250XG4gICAgICAgICAgICA8L2J1dHRvbj5cbiAgICAgICAgICApfVxuICAgICAgICA8L2Rpdj5cblxuICAgICAgICA8YnV0dG9uXG4gICAgICAgICAgdHlwZT1cImJ1dHRvblwiXG4gICAgICAgICAgb25DbGljaz17KCkgPT4gc2V0T3BlbigodmFsdWUpID0+ICF2YWx1ZSl9XG4gICAgICAgICAgY2xhc3NOYW1lPVwiaW5saW5lLWZsZXggaC0xMSB3LTExIGl0ZW1zLWNlbnRlciBqdXN0aWZ5LWNlbnRlciByb3VuZGVkLVs4cHhdIGJvcmRlciBib3JkZXItZXNwcmVzc28vMTAgYmctd2hpdGUvNjUgbGc6aGlkZGVuXCJcbiAgICAgICAgICBhcmlhLWxhYmVsPVwiT3BlbiBtZW51XCJcbiAgICAgICAgPlxuICAgICAgICAgIHtvcGVuID8gPFggY2xhc3NOYW1lPVwiaC01IHctNVwiIC8+IDogPE1lbnUgY2xhc3NOYW1lPVwiaC01IHctNVwiIC8+fVxuICAgICAgICA8L2J1dHRvbj5cbiAgICAgIDwvZGl2PlxuXG4gICAgICB7b3BlbiAmJiAoXG4gICAgICAgIDxkaXYgY2xhc3NOYW1lPVwiYm9yZGVyLXQgYm9yZGVyLXdoaXRlLzUwIGJnLXBvcmNlbGFpbiBweC00IHBiLTQgbGc6aGlkZGVuXCI+XG4gICAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJncmlkIGdhcC0yIHB0LTNcIj5cbiAgICAgICAgICAgIHtuYXZJdGVtcy5tYXAoKFtsYWJlbCwgaWRdKSA9PiAoXG4gICAgICAgICAgICAgIDxidXR0b25cbiAgICAgICAgICAgICAgICBrZXk9e2lkfVxuICAgICAgICAgICAgICAgIHR5cGU9XCJidXR0b25cIlxuICAgICAgICAgICAgICAgIG9uQ2xpY2s9eygpID0+IGdvVG8oaWQpfVxuICAgICAgICAgICAgICAgIGNsYXNzTmFtZT1cInJvdW5kZWQtWzhweF0gcHgtMyBweS0zIHRleHQtbGVmdCB0ZXh0LXNtIGZvbnQtc2VtaWJvbGQgdGV4dC1lc3ByZXNzbyBob3ZlcjpiZy13aGl0ZVwiXG4gICAgICAgICAgICAgID5cbiAgICAgICAgICAgICAgICB7bGFiZWx9XG4gICAgICAgICAgICAgIDwvYnV0dG9uPlxuICAgICAgICAgICAgKSl9XG4gICAgICAgICAgICA8YnV0dG9uXG4gICAgICAgICAgICAgIHR5cGU9XCJidXR0b25cIlxuICAgICAgICAgICAgICBvbkNsaWNrPXsoKSA9PiB7XG4gICAgICAgICAgICAgICAgc2V0T3BlbihmYWxzZSk7XG4gICAgICAgICAgICAgICAgb25Nb2RlQ2hhbmdlKFwiYWRtaW5cIik7XG4gICAgICAgICAgICAgIH19XG4gICAgICAgICAgICAgIGNsYXNzTmFtZT1cInJvdW5kZWQtWzhweF0gYmctaW5rIHB4LTMgcHktMyB0ZXh0LWxlZnQgdGV4dC1zbSBmb250LXNlbWlib2xkIHRleHQtcG9yY2VsYWluXCJcbiAgICAgICAgICAgID5cbiAgICAgICAgICAgICAgQWRtaW4gRGFzaGJvYXJkXG4gICAgICAgICAgICA8L2J1dHRvbj5cbiAgICAgICAgICA8L2Rpdj5cbiAgICAgICAgPC9kaXY+XG4gICAgICApfVxuICAgIDwvaGVhZGVyPlxuICApO1xufVxuIl0sImZpbGUiOiJDOi9Vc2Vycy9zcGVlZHkvRGVza3RvcC90aGVib3R0bGVnYWxsZXJ5L3NyYy9jb21wb25lbnRzL3NlY3Rpb25zL0hlYWRlci5qc3gifQ==

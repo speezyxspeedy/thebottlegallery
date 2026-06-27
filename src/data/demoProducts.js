@@ -1,0 +1,103 @@
+import { productArtwork } from "../lib/artwork";
+
+export const defaultCategories = [
+  "Mandala Art",
+  "Bottle Art",
+  "Mirror Art",
+  "MDF Art",
+  "Wall Decor",
+  "Festival Collection",
+];
+
+export const demoProducts = [
+  {
+    id: "demo-mandala-01",
+    name: "Aarohi Mandala Wall Plate",
+    category: "Mandala Art",
+    size: "12 inch round",
+    price: 2499,
+    description:
+      "Hand-dotted mandala wall plate with gold detailing, made for calm corners, pooja walls, and artistic living rooms.",
+    images: [productArtwork("mandala", "Mandala")],
+    tags: ["mandala", "gold", "wall decor"],
+    availability: "Available",
+    featured: true,
+    festivalCollection: false,
+    createdAt: "2026-06-01T08:00:00.000Z",
+  },
+  {
+    id: "demo-bottle-01",
+    name: "Noor Painted Bottle Duo",
+    category: "Bottle Art",
+    size: "Set of 2 | 11 inch",
+    price: 1899,
+    description:
+      "Upcycled glass bottle art finished with boho leaves, mandala strokes, and a warm artisanal surface.",
+    images: [productArtwork("bottle", "Bottle")],
+    tags: ["bottle art", "upcycled", "boho"],
+    availability: "Available",
+    featured: true,
+    festivalCollection: false,
+    createdAt: "2026-06-03T08:00:00.000Z",
+  },
+  {
+    id: "demo-mirror-01",
+    name: "Sunehri Mirror Frame",
+    category: "Mirror Art",
+    size: "10 inch mirror",
+    price: 3299,
+    description:
+      "Decorative mirror art with hand-painted accents and a muted gold border for entryways and vanity walls.",
+    images: [productArtwork("mirror", "Mirror")],
+    tags: ["mirror", "gold", "entryway"],
+    availability: "Available",
+    featured: true,
+    festivalCollection: false,
+    createdAt: "2026-06-05T08:00:00.000Z",
+  },
+  {
+    id: "demo-mdf-01",
+    name: "Kesariya MDF Toran Panel",
+    category: "MDF Art",
+    size: "18 x 8 inch",
+    price: 2799,
+    description:
+      "Hand-painted MDF panel with layered motifs, made for festive doors, console styling, and gifting.",
+    images: [productArtwork("mdf", "MDF")],
+    tags: ["mdf", "toran", "handmade"],
+    availability: "Sold Out",
+    featured: false,
+    festivalCollection: true,
+    createdAt: "2026-06-07T08:00:00.000Z",
+  },
+  {
+    id: "demo-wall-01",
+    name: "Mitti Luxe Wall Decor Set",
+    category: "Wall Decor",
+    size: "Set of 3",
+    price: 4599,
+    description:
+      "A curated trio of handcrafted wall accents with earthy tones, black line work, and antique gold highlights.",
+    images: [productArtwork("wall", "Wall")],
+    tags: ["wall decor", "set", "premium"],
+    availability: "Available",
+    featured: false,
+    festivalCollection: false,
+    createdAt: "2026-06-09T08:00:00.000Z",
+  },
+  {
+    id: "demo-festival-01",
+    name: "Diya Glow Festive Hamper",
+    category: "Festival Collection",
+    size: "Gift box set",
+    price: 2199,
+    description:
+      "A festive handmade decor hamper with painted accents, gift-ready styling, and warm celebration details.",
+    images: [productArtwork("festival", "Festive")],
+    tags: ["festival", "gift", "diwali"],
+    availability: "Available",
+    featured: true,
+    festivalCollection: true,
+    createdAt: "2026-06-11T08:00:00.000Z",
+  },
+];

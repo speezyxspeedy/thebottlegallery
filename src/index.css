@@ -1,0 +1,64 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-width: 320px;
+    background: #fbf5ea;
+    color: #211814;
+    font-family: "Inter", system-ui, sans-serif;
+  }
+
+  button,
+  a,
+  input,
+  textarea,
+  select {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+@layer components {
+  .section-kicker {
+    @apply text-sm font-extrabold uppercase tracking-[0.26em] text-bronze;
+  }
+
+  .section-title {
+    @apply mt-3 max-w-3xl font-display text-4xl leading-tight text-ink sm:text-5xl;
+  }
+
+  .form-label {
+    @apply mb-2 block text-xs font-bold uppercase tracking-[0.16em] text-bronze;
+  }
+
+  .form-input {
+    @apply min-h-12 w-full rounded-[8px] border border-espresso/10 bg-white px-4 text-sm font-medium text-espresso outline-none transition placeholder:text-espresso/40 focus:border-champagne focus:ring-4 focus:ring-champagne/15;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .scroll-reveal {
+    animation: reveal linear both;
+    animation-timeline: view();
+    animation-range: entry 8% cover 30%;
+  }
+
+  @keyframes reveal {
+    from {
+      opacity: 0;
+      transform: translateY(34px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
