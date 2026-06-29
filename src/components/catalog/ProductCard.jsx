@@ -66,7 +66,7 @@ export default function ProductCard({ product, onViewProduct, compact = false })
         </div>
 
         <p className="line-clamp-3 text-sm leading-6 text-espresso/72">
-          {product.description}
+          {product.shortDescription || product.description}
         </p>
 
         <div className="flex flex-col gap-2 sm:flex-row">

@@ -27,7 +27,7 @@ export default function BulkCsvUpload({ busy, categories, onImport }) {
             description: row.description || "",
             images: normalizeImages(row.images),
             tags: normalizeTags(row.tags),
-            availability: row.availability === "Sold Out" ? "Sold Out" : "Available",
+            availability: row.availability === "Sold Out" ? "Sold Out" : "Active",
             featured: toBoolean(row.featured),
             festivalCollection: toBoolean(row.festivalCollection),
             createdAt: new Date().toISOString(),

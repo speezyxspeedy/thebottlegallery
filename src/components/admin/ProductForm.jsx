@@ -6,13 +6,14 @@ import ImageDropzone from "./ImageDropzone";
 
 const blankProduct = {
   name: "",
-  category: "Mandala Art",
+  category: "Custom Paintings",
   size: "",
   price: "",
+  shortDescription: "",
   description: "",
   images: [],
   tags: [],
-  availability: "Available",
+  availability: "Active",
   featured: false,
   festivalCollection: false,
 };
@@ -46,9 +47,12 @@ export default function ProductForm({
       ...form,
       id: form.id || "preview",
       name: form.name || "Product Name",
-      category: form.category || categories[0] || "Mandala Art",
+      category: form.category || categories[0] || "Custom Paintings",
       size: form.size || "Custom size",
       price: Number(form.price || 0),
+      shortDescription:
+        form.shortDescription ||
+        "A short teaser describing this beautiful handmade art piece.",
       description:
         form.description ||
         "Preview your handmade decor description before publishing.",
@@ -85,6 +89,13 @@ export default function ProductForm({
       ...current,
       images: (current.images || []).filter((item) => item !== image),
     }));
+  }
+
+  function setMainImage(image) {
+    setForm((current) => {
+      const rest = (current.images || []).filter((item) => item !== image);
+      return { ...current, images: [image, ...rest] };
+    });
   }
 
   return (
@@ -138,7 +149,17 @@ export default function ProductForm({
         </div>
 
         <label className="mt-4 block">
-          <span className="form-label">Description</span>
+          <span className="form-label">Short Description</span>
+          <textarea
+            className="form-input min-h-20 resize-y py-3"
+            value={form.shortDescription}
+            onChange={(event) => updateField("shortDescription", event.target.value)}
+            required
+          />
+        </label>
+
+        <label className="mt-4 block">
+          <span className="form-label">Full Description</span>
           <textarea
             className="form-input min-h-32 resize-y py-3"
             value={form.description}
@@ -159,14 +180,15 @@ export default function ProductForm({
 
         <div className="mt-5 grid gap-4 sm:grid-cols-2">
           <label>
-            <span className="form-label">Availability</span>
+            <span className="form-label">Status</span>
             <select
               className="form-input"
               value={form.availability}
               onChange={(event) => updateField("availability", event.target.value)}
             >
-              <option>Available</option>
-              <option>Sold Out</option>
+              <option value="Active">Active</option>
+              <option value="Draft">Draft</option>
+              <option value="Sold Out">Sold Out</option>
             </select>
           </label>
           <div className="grid content-end gap-3 rounded-[8px] border border-white/70 bg-white/55 p-4">
@@ -199,9 +221,18 @@ export default function ProductForm({
 
         {form.images?.length > 0 && (
           <div className="mt-5 grid grid-cols-3 gap-3 sm:grid-cols-5">
-            {form.images.map((image) => (
+            {form.images.map((image, index) => (
               <div key={image} className="relative aspect-square overflow-hidden rounded-[8px]">
                 <img src={image} alt="" className="h-full w-full object-cover" />
+                {index !== 0 && (
+                  <button
+                    type="button"
+                    onClick={() => setMainImage(image)}
+                    className="absolute left-1 top-1 rounded-full bg-champagne px-2 py-1 text-[10px] font-bold text-ink"
+                  >
+                    Set Main
+                  </button>
+                )}
                 <button
                   type="button"
                   onClick={() => removeImage(image)}

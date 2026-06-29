@@ -3,7 +3,7 @@ import { useState } from "react";
 
 export default function AdminLogin({ onLogin, isSupabaseConfigured }) {
   const [email, setEmail] = useState(
-    import.meta.env.VITE_DEMO_ADMIN_EMAIL || "admin@thebottlegallery.com",
+    import.meta.env.VITE_DEMO_ADMIN_EMAIL || "gshubh349@gmail.com",
   );
   const [password, setPassword] = useState("");
   const [error, setError] = useState("");
@@ -38,7 +38,7 @@ export default function AdminLogin({ onLogin, isSupabaseConfigured }) {
 
         {!isSupabaseConfigured && (
           <p className="mt-4 rounded-[8px] border border-champagne/45 bg-porcelain p-3 text-sm leading-6 text-espresso/70">
-            Demo login: admin@thebottlegallery.com / admin123
+            Demo login: gshubh349@gmail.com / Shubh@1234
           </p>
         )}
 

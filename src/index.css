@@ -42,6 +42,18 @@
   .form-input {
     @apply min-h-12 w-full rounded-[8px] border border-espresso/10 bg-white px-4 text-sm font-medium text-espresso outline-none transition placeholder:text-espresso/40 focus:border-champagne focus:ring-4 focus:ring-champagne/15;
   }
+
+  .admin-btn {
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-[8px] border border-espresso/10 bg-white px-4 text-sm font-bold text-ink transition hover:border-champagne hover:bg-porcelain disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .admin-btn-primary {
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-[8px] bg-ink px-4 text-sm font-bold text-porcelain transition hover:bg-bronze disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .admin-btn-danger {
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-[8px] border border-red-200 bg-red-50 px-4 text-sm font-bold text-red-700 transition hover:bg-red-100 disabled:cursor-not-allowed disabled:opacity-50;
+  }
 }
 
 @media (prefers-reduced-motion: no-preference) {
